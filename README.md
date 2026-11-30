@@ -81,4 +81,4 @@ const BLINK_TOTAL_MS = 410; // Eyelid blink duration (ms)
 
 ## License
 
-MIT License — feel free to use and customize for your own projects.
+MIT License — Copyright © 2026 **ALEXIOS (`bkzz4444`)**. See [LICENSE](./LICENSE) for details.
